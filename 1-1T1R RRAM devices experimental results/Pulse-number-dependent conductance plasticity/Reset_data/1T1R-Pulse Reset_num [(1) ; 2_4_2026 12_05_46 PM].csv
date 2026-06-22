@@ -1,0 +1,783 @@
+﻿
+SetupTitle, 1T1R-Pulse Reset_num
+PrimitiveTest, I/V-t Sampling
+TestParameter, Context.MainFrame, B1500A
+TestParameter, Channel.UnitType, SMU, SMU, SPGU, SMU
+TestParameter, Channel.Unit, SMU4:HR, SMU1:HP, SPGU1:HV, SMU2:HP
+TestParameter, Channel.IName, IS, IB, , IG
+TestParameter, Channel.VName, VS, VB, SPGUV1, VG
+TestParameter, Channel.Mode, V, COMMON, VPULSE, V
+TestParameter, Channel.Index, 
+TestParameter, Channel.Time, Time
+TestParameter, Measurement.Port.Unit, SMU4:HR, SMU1:HP, SPGU1:HV, SMU2:HP
+TestParameter, Measurement.Port.SeriesResistor, NONE, NONE, NONE
+TestParameter, Measurement.Port.Filter, ON, ON, ON
+TestParameter, Measurement.Port.OutputVoltageComparison, 0, 0, 0
+TestParameter, Measurement.Sampling.Scale, LINEAR
+TestParameter, Measurement.Sampling.Interval, 0.004
+TestParameter, Measurement.Sampling.Count, 501
+TestParameter, Measurement.Sampling.HoldTime, 0
+TestParameter, Measurement.Sampling.BaseHoldTime, 0
+TestParameter, Measurement.Sampling.OutputSequence, SEQUENTIAL
+TestParameter, Measurement.PostOutput.Value, SOURCE
+TestParameter, Measurement.PostOutput.Retention, OFF
+TestParameter, Measurement.Bias.Source, 0.1, 0, 0, 4.99
+TestParameter, Measurement.Bias.Compliance, 0.1, 1, 0.1
+TestParameter, Measurement.Monitor.Unit, SMU4:HR, SMU1:HP, SMU2:HP
+TestParameter, Measurement.Monitor.Adc, HR ADC, HR ADC, HR ADC
+TestParameter, Measurement.Monitor.Measurement, Compliance Side, Compliance Side, Compliance Side
+TestParameter, Measurement.Monitor.RangingMode, LIMITED, LIMITED, LIMITED
+TestParameter, Measurement.Monitor.RangeBoundary, 1nA, 1nA, 1nA
+TestParameter, Measurement.Monitor.RangeRating, BY FULL RANGE, BY FULL RANGE, BY FULL RANGE
+TestParameter, Measurement.Monitor.RangeRatingCoeff, 50, 50, 50
+TestParameter, Measurement.Adc.HighSpeed.Mode, AUTO
+TestParameter, Measurement.Adc.HighSpeed.Coeff, 1
+TestParameter, Measurement.Adc.HighResolution.AutoZero, OFF
+TestParameter, Measurement.Adc.HighResolution.Mode, AUTO
+TestParameter, Measurement.Adc.HighResolution.Coeff, 6
+TestParameter, Measurement.WaitTime.Source.Coeff, 1
+TestParameter, Measurement.WaitTime.Source.Offset, 0
+TestParameter, Measurement.WaitTime.Monitor.Coeff, 1
+TestParameter, Measurement.WaitTime.Monitor.Offset, 0
+TestParameter, Measurement.Spgu.RunControl.Type, FREE RUN
+TestParameter, Measurement.Spgu.RunControl.Count, 1
+TestParameter, Measurement.Spgu.RunControl.Duration, 1E-06
+TestParameter, Measurement.Spgu.Load.Value, 1000000
+TestParameter, Measurement.Spgu.Pulse.Period, 0.1
+TestParameter, Measurement.Spgu.Pulse.PulseUnit.PulseType, 2-Level Pulse
+TestParameter, Measurement.Spgu.Pulse.PulseUnit.PrimaryPulseSource.Base, 0
+TestParameter, Measurement.Spgu.Pulse.PulseUnit.PrimaryPulseSource.Peak, -1.6
+TestParameter, Measurement.Spgu.Pulse.PulseUnit.PrimaryPulseSource.Delay, 0.05
+TestParameter, Measurement.Spgu.Pulse.PulseUnit.PrimaryPulseSource.Width, 5E-08
+TestParameter, Measurement.Spgu.Pulse.PulseUnit.PrimaryPulseSource.Leading, 8E-09
+TestParameter, Measurement.Spgu.Pulse.PulseUnit.PrimaryPulseSource.Trailing, 8E-09
+TestParameter, Measurement.Spgu.Pulse.PulseUnit.SecondaryPulseSource.Base, 0
+TestParameter, Measurement.Spgu.Pulse.PulseUnit.SecondaryPulseSource.Peak, 0.5
+TestParameter, Measurement.Spgu.Pulse.PulseUnit.SecondaryPulseSource.Delay, 0
+TestParameter, Measurement.Spgu.Pulse.PulseUnit.SecondaryPulseSource.Width, 1E-07
+TestParameter, Measurement.Spgu.Pulse.PulseUnit.SecondaryPulseSource.Leading, 2E-08
+TestParameter, Measurement.Spgu.Pulse.PulseUnit.SecondaryPulseSource.Trailing, 2E-08
+TestParameter, Measurement.Spgu.Pulse.PulseUnit.OpenDrainSwitch.Mode, DISABLE
+TestParameter, Measurement.Spgu.Pulse.PulseUnit.OpenDrainSwitch.Delay, 0
+TestParameter, Measurement.Spgu.Pulse.PulseUnit.OpenDrainSwitch.Width, 1E-07
+TestParameter, Measurement.Spgu.Pulse.PulseUnit.OpenDrainSwitch.Normal, CLOSE
+TestParameter, Measurement.Spgu.Alwg.Source.Alwg.PatternRepetition, 1
+TestParameter, Function.User.Name, R, G
+TestParameter, Function.User.Unit, ohm, S
+TestParameter, Function.User.Definition, abs(VS/IS), abs(IS/VS)
+TestParameter, Output.Graph.Enabled, true
+TestParameter, Output.Graph.AutoScaling, false
+TestParameter, Output.Graph.XAxis.Data, Time
+TestParameter, Output.Graph.XAxis.Scale, Linear
+TestParameter, Output.Graph.XAxis.Left, 0
+TestParameter, Output.Graph.XAxis.Right, 0.4
+TestParameter, Output.Graph.XAxis.RunTimeAutoScale, false
+TestParameter, Output.Graph.YAxis.Data, R, G
+TestParameter, Output.Graph.YAxis.Scale, Linear, Linear
+TestParameter, Output.Graph.YAxis.Bottom, 0, 0
+TestParameter, Output.Graph.YAxis.Top, 1, 1
+TestParameter, Output.Graph.YAxis.Group, , 
+TestParameter, Output.Graph.YAxis.RunTimeAutoScale, false, false
+TestParameter, Output.List.Data, R, G
+TestParameter, AutoAnalysis.Interpolation, false
+TestParameter, AutoAnalysis.Var2StepCount, 1
+TestParameter, AutoAnalysis.Var2StepScript, 
+TestParameter, AutoAnalysis.Line1.Enabled, false
+TestParameter, AutoAnalysis.Line1.Type, 1
+TestParameter, AutoAnalysis.Line1.Fix, True
+TestParameter, AutoAnalysis.Line1.YAxis, 0
+TestParameter, AutoAnalysis.Line1.Point1.Type, 0
+TestParameter, AutoAnalysis.Line1.Point1.XY.X, 
+TestParameter, AutoAnalysis.Line1.Point1.XY.Y, 
+TestParameter, AutoAnalysis.Line1.Point1.Data.Var, 
+TestParameter, AutoAnalysis.Line1.Point1.Data.Condition, 
+TestParameter, AutoAnalysis.Line1.Point1.Data.Start, false
+TestParameter, AutoAnalysis.Line1.Point1.Data.StartVar, 
+TestParameter, AutoAnalysis.Line1.Point1.Data.StartCondition, 
+TestParameter, AutoAnalysis.Line1.Point2.Type, 0
+TestParameter, AutoAnalysis.Line1.Point2.XY.X, 
+TestParameter, AutoAnalysis.Line1.Point2.XY.Y, 
+TestParameter, AutoAnalysis.Line1.Point2.Data.Var, 
+TestParameter, AutoAnalysis.Line1.Point2.Data.Condition, 
+TestParameter, AutoAnalysis.Line1.Point2.Data.Start, false
+TestParameter, AutoAnalysis.Line1.Point2.Data.StartVar, 
+TestParameter, AutoAnalysis.Line1.Point2.Data.StartCondition, 
+TestParameter, AutoAnalysis.Line1.GradientExpr, 0
+TestParameter, AutoAnalysis.Line2.Enabled, false
+TestParameter, AutoAnalysis.Line2.Type, 1
+TestParameter, AutoAnalysis.Line2.Fix, True
+TestParameter, AutoAnalysis.Line2.YAxis, 0
+TestParameter, AutoAnalysis.Line2.Point1.Type, 0
+TestParameter, AutoAnalysis.Line2.Point1.XY.X, 
+TestParameter, AutoAnalysis.Line2.Point1.XY.Y, 
+TestParameter, AutoAnalysis.Line2.Point1.Data.Var, 
+TestParameter, AutoAnalysis.Line2.Point1.Data.Condition, 
+TestParameter, AutoAnalysis.Line2.Point1.Data.Start, false
+TestParameter, AutoAnalysis.Line2.Point1.Data.StartVar, 
+TestParameter, AutoAnalysis.Line2.Point1.Data.StartCondition, 
+TestParameter, AutoAnalysis.Line2.Point2.Type, 0
+TestParameter, AutoAnalysis.Line2.Point2.XY.X, 
+TestParameter, AutoAnalysis.Line2.Point2.XY.Y, 
+TestParameter, AutoAnalysis.Line2.Point2.Data.Var, 
+TestParameter, AutoAnalysis.Line2.Point2.Data.Condition, 
+TestParameter, AutoAnalysis.Line2.Point2.Data.Start, false
+TestParameter, AutoAnalysis.Line2.Point2.Data.StartVar, 
+TestParameter, AutoAnalysis.Line2.Point2.Data.StartCondition, 
+TestParameter, AutoAnalysis.Line2.GradientExpr, 0
+TestParameter, AutoAnalysis.Marker.Enabled, false
+TestParameter, AutoAnalysis.Marker.Data.Var, 
+TestParameter, AutoAnalysis.Marker.Data.Condition, 
+TestParameter, AutoAnalysis.Marker.Data.Start, false
+TestParameter, AutoAnalysis.Marker.Data.StartVar, 
+TestParameter, AutoAnalysis.Marker.Data.StartCondition, 
+TestParameter, Measurement.Sampling.StopCondition.Enabled, false
+TestParameter, Measurement.Sampling.StopCondition.EnableDelay, 0
+TestParameter, Measurement.Sampling.StopCondition.Name, 
+TestParameter, Measurement.Sampling.StopCondition.Threshold, 0
+TestParameter, Measurement.Sampling.StopCondition.Event, Val > Th
+TestParameter, Measurement.Sampling.StopCondition.EventCount, 1
+MetaData, TestRecord.EntryPoint, true
+MetaData, TestRecord.RecordTime, 02/04/2026 12:05:46
+MetaData, TestRecord.TestTarget, 
+MetaData, TestRecord.IterationIndex, 1
+MetaData, TestRecord.Preservation, true
+MetaData, TestRecord.Flag, 
+MetaData, TestRecord.Remarks, 
+MetaData, TestRecord.LinkKey, 3a8c860e-299b-4274-a860-2ee2e5a4d737
+MetaData, TestRecord.Parameters, 
+AnalysisSetup, Analysis.Setup.Vector.Graph.Enabled, true
+AnalysisSetup, Analysis.Setup.Vector.Graph.ActiveYAxis, 0
+AnalysisSetup, Analysis.Setup.Vector.Graph.LeftYAxis, 0
+AnalysisSetup, Analysis.Setup.Vector.Graph.RightYAxis, 1
+AnalysisSetup, Analysis.Setup.Vector.Graph.XAxis.Name, Time
+AnalysisSetup, Analysis.Setup.Vector.Graph.XAxis.GroupName, 
+AnalysisSetup, Analysis.Setup.Vector.Graph.XAxis.RunTimeAutoScale, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.XAxis.Unit, s
+AnalysisSetup, Analysis.Setup.Vector.Graph.XAxis.Scale, Linear
+AnalysisSetup, Analysis.Setup.Vector.Graph.XAxis.Left, 0
+AnalysisSetup, Analysis.Setup.Vector.Graph.XAxis.Right, 0.4
+AnalysisSetup, Analysis.Setup.Vector.Graph.YAxis.Name, R, G
+AnalysisSetup, Analysis.Setup.Vector.Graph.YAxis.GroupName, , 
+AnalysisSetup, Analysis.Setup.Vector.Graph.YAxis.RunTimeAutoScale, false, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.YAxis.Unit, ohm, S
+AnalysisSetup, Analysis.Setup.Vector.Graph.YAxis.Scale, Linear, Linear
+AnalysisSetup, Analysis.Setup.Vector.Graph.YAxis.Bottom, 0, 0
+AnalysisSetup, Analysis.Setup.Vector.Graph.YAxis.Top, 1, 1
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Marker.Enabled, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Marker.Interpolation, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Marker.Index, 0
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Marker.Step, 0
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Cursor.Enabled, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Cursor.Active, true
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Cursor.NormalX, 0.5
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Cursor.NormalY, 0.5
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line1.Enabled, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line1.Active, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line1.Fix, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line1.Type, 1
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line1.YAxisIndex, 0
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line1.LastIndex, -1
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line1.LastStep, -1
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line1.Cursor1.Enabled, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line1.Cursor1.Active, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line1.Cursor1.NormalX, 0.5
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line1.Cursor1.NormalY, 0.5
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line1.Cursor2.Enabled, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line1.Cursor2.Active, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line1.Cursor2.NormalX, 0.5
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line1.Cursor2.NormalY, 0.5
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line1.Gradient, 
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line2.Enabled, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line2.Active, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line2.Fix, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line2.Type, 1
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line2.YAxisIndex, 0
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line2.LastIndex, -1
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line2.LastStep, -1
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line2.Cursor1.Enabled, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line2.Cursor1.Active, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line2.Cursor1.NormalX, 0.5
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line2.Cursor1.NormalY, 0.5
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line2.Cursor2.Enabled, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line2.Cursor2.Active, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line2.Cursor2.NormalX, 0.5
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line2.Cursor2.NormalY, 0.5
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line2.Gradient, 
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.BackgroundColor, -1
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.TextColor, -16777216
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.GridColor, -3618616
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.LineColor, -65336
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Var2LabelColor, -11513776
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.ChangeToColor, -24416
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.GridStyle, 0
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.LineStyle, 0
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Var2LabelStyle, Adjacent
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y1.Visible, true
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y1.PlotColor, -16777036
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y1.Thickness, 1
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y1.PlotStyle, 0
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y2.Visible, true
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y2.PlotColor, -39936
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y2.Thickness, 1
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y2.PlotStyle, 0
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y3.Visible, true
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y3.PlotColor, -16731136
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y3.Thickness, 1
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y3.PlotStyle, 0
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y4.Visible, true
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y4.PlotColor, -8892376
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y4.Thickness, 1
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y4.PlotStyle, 0
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y5.Visible, true
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y5.PlotColor, -65536
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y5.Thickness, 1
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y5.PlotStyle, 0
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y6.Visible, true
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y6.PlotColor, -14336
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y6.Thickness, 1
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y6.PlotStyle, 0
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y7.Visible, true
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y7.PlotColor, -6946586
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y7.Thickness, 1
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y7.PlotStyle, 0
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y8.Visible, true
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y8.PlotColor, -16733546
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y8.Thickness, 1
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y8.PlotStyle, 0
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Text.AxisTitle.FontName, Tahoma
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Text.AxisTitle.RelativeSize, Medium
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Text.AxisTitle.Size, 7
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Text.ScaleText.FontName, Tahoma
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Text.ScaleText.RelativeSize, Medium
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Text.ScaleText.Size, 7
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Text.Legend.FontName, Tahoma
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Text.Legend.RelativeSize, Medium
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Text.Legend.Size, 7
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Scale.LogTickedDecadeCount, 6
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.LogoVisible, true
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.GridVisible, true
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.SetupSummaryVisible, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.ChangeColorEnabled, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.MinorTicksValueVisible, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.CursorFormat, 0
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.CursorDigits, 6
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.MarkerFormat, 0
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.MarkerDigits, 6
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.InterceptFormat, 0
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.InterceptDigits, 6
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Var2LabelVisible, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.ParametersVisible, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.GridNumberFixity, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.AddsVerticalMargin, true
+AnalysisSetup, Analysis.Setup.Vector.Graph.Notes, 
+AnalysisSetup, Analysis.Setup.Vector.Graph.SetupInfo, 		0	0	0
+AnalysisSetup, Analysis.Setup.Vector.List.Datum.Name, R, G
+AnalysisSetup, Analysis.Setup.Vector.List.Datum.Unit, ohm, S
+AnalysisSetup, Analysis.Setup.Preference.GraphVisible, true
+AnalysisSetup, Analysis.Setup.Preference.ListVisible, true
+AnalysisSetup, Analysis.Setup.Preference.ScalarVisible, true
+AnalysisSetup, Analysis.Setup.Title, 1T1R-Pulse Reset_num
+Dimension1, 501, 501, 501, 501, 501
+Dimension2, 1, 1, 1, 1, 1
+DataName, VS, Time, IS, R, G
+DataValue, 0.1, 0.01, 2.8772E-05, 3475.6012790212708, 0.00028772
+DataValue, 0.1, 0.01271, 2.881E-05, 3471.0170079833392, 0.0002881
+DataValue, 0.1, 0.016700000000000003, 2.8746000000000002E-05, 3478.7448688513182, 0.00028746
+DataValue, 0.1, 0.020710000000000003, 2.8746000000000002E-05, 3478.7448688513182, 0.00028746
+DataValue, 0.1, 0.024700000000000003, 2.8764E-05, 3476.5679321373941, 0.00028764
+DataValue, 0.1, 0.028710000000000003, 2.8772E-05, 3475.6012790212708, 0.00028772
+DataValue, 0.1, 0.0327, 2.8776E-05, 3475.1181540172365, 0.00028775999999999997
+DataValue, 0.1, 0.03671, 2.8706000000000003E-05, 3483.5922803595067, 0.00028706
+DataValue, 0.1, 0.0407, 2.8724E-05, 3481.409274474307, 0.00028724
+DataValue, 0.1, 0.044820000000000006, 2.8688E-05, 3485.7780256553265, 0.00028688
+DataValue, 0.1, 0.048700000000000007, 2.8740000000000003E-05, 3479.4711203897004, 0.0002874
+DataValue, 0.1, 0.052710000000000007, 2.2376E-05, 4469.0740078655708, 0.00022375999999999999
+DataValue, 0.1, 0.056690000000000004, 2.2526E-05, 4439.3145698304179, 0.00022526
+DataValue, 0.1, 0.060700000000000004, 2.2558E-05, 4433.0171114460509, 0.00022558
+DataValue, 0.1, 0.064700000000000008, 2.2272E-05, 4489.9425287356325, 0.00022271999999999998
+DataValue, 0.1, 0.068920000000000009, 2.255E-05, 4434.5898004434594, 0.00022549999999999998
+DataValue, 0.1, 0.072710000000000011, 2.2418E-05, 4460.7012222321346, 0.00022418
+DataValue, 0.1, 0.0767, 2.2512E-05, 4442.0753375977256, 0.00022511999999999999
+DataValue, 0.1, 0.080690000000000012, 2.2584E-05, 4427.91356712717, 0.00022584
+DataValue, 0.1, 0.08483, 2.2618E-05, 4421.2574056061549, 0.00022617999999999998
+DataValue, 0.1, 0.0887, 2.2578E-05, 4429.0902648595984, 0.00022578
+DataValue, 0.1, 0.092690000000000008, 2.2798E-05, 4386.3496797964735, 0.00022798
+DataValue, 0.1, 0.096690000000000012, 2.2716E-05, 4402.1834830075722, 0.00022716
+DataValue, 0.1, 0.10087, 2.2568E-05, 4431.052818149592, 0.00022568
+DataValue, 0.1, 0.10470000000000002, 2.2716E-05, 4402.1834830075722, 0.00022716
+DataValue, 0.1, 0.10869000000000001, 2.2582E-05, 4428.3057302276147, 0.00022582
+DataValue, 0.1, 0.11269000000000001, 2.2586E-05, 4427.5214734791462, 0.00022585999999999998
+DataValue, 0.1, 0.11817000000000001, 2.26E-05, 4424.7787610619471, 0.000226
+DataValue, 0.1, 0.12070000000000002, 2.2586E-05, 4427.5214734791462, 0.00022585999999999998
+DataValue, 0.1, 0.12469000000000001, 2.2708E-05, 4403.7343667429986, 0.00022708
+DataValue, 0.1, 0.12869, 2.2954E-05, 4356.5391652870958, 0.00022954
+DataValue, 0.1, 0.134, 2.2542000000000002E-05, 4436.1636057137785, 0.00022542000000000002
+DataValue, 0.1, 0.13670000000000002, 2.2542000000000002E-05, 4436.1636057137785, 0.00022542000000000002
+DataValue, 0.1, 0.14069, 2.2712000000000002E-05, 4402.9587883057411, 0.00022712
+DataValue, 0.1, 0.14469, 2.254E-05, 4436.5572315882873, 0.0002254
+DataValue, 0.1, 0.14987, 1.982E-05, 5045.4086781029264, 0.0001982
+DataValue, 0.1, 0.1527, 1.7882E-05, 5592.2156358349184, 0.00017881999999999997
+DataValue, 0.1, 0.15669000000000002, 1.9036000000000002E-05, 5253.2044547173773, 0.00019036000000000001
+DataValue, 0.1, 0.16069, 1.8056E-05, 5538.325210456358, 0.00018056
+DataValue, 0.1, 0.16556, 1.8086E-05, 5529.1385602123191, 0.00018085999999999997
+DataValue, 0.1, 0.16870000000000002, 1.8066E-05, 5535.259603675413, 0.00018066
+DataValue, 0.1, 0.17269, 1.8316000000000002E-05, 5459.7073596855207, 0.00018316
+DataValue, 0.1, 0.17669, 1.863E-05, 5367.6865271068173, 0.00018629999999999998
+DataValue, 0.1, 0.18134, 1.8578E-05, 5382.7107331252018, 0.00018578
+DataValue, 0.1, 0.1847, 1.8598E-05, 5376.9222497042692, 0.00018598
+DataValue, 0.1, 0.18869000000000002, 1.8514E-05, 5401.3179215728642, 0.00018513999999999998
+DataValue, 0.1, 0.19269000000000003, 1.8492000000000002E-05, 5407.7438892494047, 0.00018492
+DataValue, 0.1, 0.19755, 1.8484E-05, 5410.0843973165984, 0.00018484
+DataValue, 0.1, 0.20168000000000003, 1.8038E-05, 5543.8518682780805, 0.00018037999999999998
+DataValue, 0.1, 0.20871, 1.7804E-05, 5616.7153448663221, 0.00017804
+DataValue, 0.1, 0.21271, 1.7584E-05, 5686.988171064605, 0.00017584
+DataValue, 0.1, 0.21670000000000003, 1.7798E-05, 5618.6088324530847, 0.00017798
+DataValue, 0.1, 0.22069000000000003, 1.7962000000000002E-05, 5567.3087629439924, 0.00017962000000000002
+DataValue, 0.1, 0.22469000000000003, 1.8152000000000002E-05, 5509.0348171000442, 0.00018152
+DataValue, 0.1, 0.22871000000000002, 1.8218E-05, 5489.0767372927876, 0.00018218
+DataValue, 0.1, 0.23371000000000003, 1.8168E-05, 5504.1831792162047, 0.00018167999999999998
+DataValue, 0.1, 0.23671000000000003, 1.7796E-05, 5619.2402787143183, 0.00017795999999999998
+DataValue, 0.1, 0.24070000000000003, 1.783E-05, 5608.5249579360634, 0.0001783
+DataValue, 0.1, 0.24471, 1.8030000000000002E-05, 5546.3117027176922, 0.00018030000000000002
+DataValue, 0.1, 0.24870000000000003, 1.8214000000000002E-05, 5490.2822005051057, 0.00018214000000000002
+DataValue, 0.1, 0.25271000000000005, 1.9096E-05, 5236.6987850858814, 0.00019096
+DataValue, 0.1, 0.25670000000000004, 1.8898E-05, 5291.56524499947, 0.00018898
+DataValue, 0.1, 0.26071, 1.8882E-05, 5296.049147336088, 0.00018882
+DataValue, 0.1, 0.26470000000000005, 1.8886000000000002E-05, 5294.9274594938051, 0.00018886
+DataValue, 0.1, 0.26869000000000004, 1.8794E-05, 5320.8470788549539, 0.00018794
+DataValue, 0.1, 0.27287, 1.8806E-05, 5317.4518770605127, 0.00018805999999999999
+DataValue, 0.1, 0.2807, 1.8984E-05, 5267.5937631689849, 0.00018983999999999999
+DataValue, 0.1, 0.28496000000000005, 1.8782E-05, 5324.2466191033973, 0.00018782
+DataValue, 0.1, 0.2887, 1.8896E-05, 5292.12531752752, 0.00018895999999999998
+DataValue, 0.1, 0.29271, 1.889E-05, 5293.8062466913716, 0.00018889999999999998
+DataValue, 0.1, 0.29669, 1.8914000000000002E-05, 5287.088928835783, 0.00018914000000000002
+DataValue, 0.1, 0.3007, 1.8918E-05, 5285.97103287874, 0.00018918
+DataValue, 0.1, 0.30471000000000004, 1.8952E-05, 5276.4879696074295, 0.00018952
+DataValue, 0.1, 0.30876000000000003, 1.8868E-05, 5299.9788000848, 0.00018868
+DataValue, 0.1, 0.31271000000000004, 1.8872E-05, 5298.8554472234, 0.00018872
+DataValue, 0.1, 0.31671000000000005, 1.8798000000000002E-05, 5319.7148632833278, 0.00018798
+DataValue, 0.1, 0.32071000000000005, 1.891E-05, 5288.2072977260714, 0.0001891
+DataValue, 0.1, 0.32470000000000004, 1.9042E-05, 5251.54920701607, 0.00019042
+DataValue, 0.1, 0.32869000000000004, 1.9036000000000002E-05, 5253.2044547173773, 0.00019036000000000001
+DataValue, 0.1, 0.33269000000000004, 1.9012E-05, 5259.8358931201346, 0.00019012
+DataValue, 0.1, 0.3376, 1.898E-05, 5268.7038988408849, 0.0001898
+DataValue, 0.1, 0.3407, 1.886E-05, 5302.2269353128322, 0.00018859999999999998
+DataValue, 0.1, 0.34469000000000005, 1.8846000000000002E-05, 5306.1657646184867, 0.00018846000000000002
+DataValue, 0.1, 0.34869000000000006, 1.8884E-05, 5295.4882440160982, 0.00018884
+DataValue, 0.1, 0.35328000000000004, 1.2084E-05, 8275.4054948692483, 0.00012083999999999999
+DataValue, 0.1, 0.3567, 1.2258E-05, 8157.9376733561758, 0.00012257999999999998
+DataValue, 0.1, 0.36069, 1.2174E-05, 8214.22704123542, 0.00012174
+DataValue, 0.1, 0.36469, 1.2154000000000001E-05, 8227.7439526081944, 0.00012154
+DataValue, 0.1, 0.36895000000000006, 1.216E-05, 8223.6842105263167, 0.0001216
+DataValue, 0.1, 0.37270000000000003, 1.2188000000000001E-05, 8204.7915982934028, 0.00012188
+DataValue, 0.1, 0.37669, 1.2208E-05, 8191.3499344692009, 0.00012208
+DataValue, 0.1, 0.38069000000000003, 1.2222000000000001E-05, 8181.9669448535424, 0.00012222
+DataValue, 0.1, 0.38471000000000005, 1.2176E-05, 8212.87779237845, 0.00012176
+DataValue, 0.1, 0.38870000000000005, 1.2194E-05, 8200.7544694111857, 0.00012194
+DataValue, 0.1, 0.39269000000000004, 1.2168000000000001E-05, 8218.27744904668, 0.00012168
+DataValue, 0.1, 0.39685000000000004, 1.2176E-05, 8212.87779237845, 0.00012176
+DataValue, 0.1, 0.40071, 1.2166E-05, 8219.62847279303, 0.00012166
+DataValue, 0.1, 0.40470000000000006, 1.2166E-05, 8219.62847279303, 0.00012166
+DataValue, 0.1, 0.40869000000000005, 1.2192000000000001E-05, 8202.0997375328079, 0.00012192000000000001
+DataValue, 0.1, 0.41294000000000003, 1.2174E-05, 8214.22704123542, 0.00012174
+DataValue, 0.1, 0.4167, 1.2256000000000001E-05, 8159.2689295039163, 0.00012256
+DataValue, 0.1, 0.4207, 1.2188000000000001E-05, 8204.7915982934028, 0.00012188
+DataValue, 0.1, 0.42469, 1.219E-05, 8203.4454470877772, 0.0001219
+DataValue, 0.1, 0.42892, 1.2192000000000001E-05, 8202.0997375328079, 0.00012192000000000001
+DataValue, 0.1, 0.43270000000000003, 1.2164E-05, 8220.9799408089439, 0.00012164000000000001
+DataValue, 0.1, 0.43670000000000003, 1.2912000000000001E-05, 7744.7335811648081, 0.00012912
+DataValue, 0.1, 0.44069, 1.2932000000000001E-05, 7732.7559542220843, 0.00012932
+DataValue, 0.1, 0.44487000000000004, 1.2938E-05, 7729.1698871541194, 0.00012937999999999998
+DataValue, 0.1, 0.44870000000000004, 1.2922000000000001E-05, 7738.74013310633, 0.00012922
+DataValue, 0.1, 0.45270000000000005, 1.4288000000000001E-05, 6998.8801791713322, 0.00014288000000000001
+DataValue, 0.1, 0.45669000000000004, 1.272E-05, 7861.6352201257869, 0.0001272
+DataValue, 0.1, 0.46151000000000003, 1.2684000000000001E-05, 7883.9482812992746, 0.00012684
+DataValue, 0.1, 0.46470000000000006, 1.2774E-05, 7828.4014404258651, 0.00012774
+DataValue, 0.1, 0.46870000000000006, 1.2918E-05, 7741.136398823347, 0.00012918
+DataValue, 0.1, 0.47270000000000006, 1.1462E-05, 8724.4808933868444, 0.00011462
+DataValue, 0.1, 0.47805000000000003, 1.1396E-05, 8775.008775008775, 0.00011396
+DataValue, 0.1, 0.4807, 1.1394E-05, 8776.54906090925, 0.00011394
+DataValue, 0.1, 0.48469000000000007, 1.1414000000000001E-05, 8761.1704923777816, 0.00011414
+DataValue, 0.1, 0.48869, 1.1382E-05, 8785.8021437357238, 0.00011382
+DataValue, 0.1, 0.49391, 1.1412E-05, 8762.7059235892048, 0.00011412
+DataValue, 0.1, 0.49670000000000003, 1.1386E-05, 8782.715615668365, 0.00011386
+DataValue, 0.1, 0.50069000000000008, 1.1374E-05, 8791.9817126780381, 0.00011373999999999999
+DataValue, 0.1, 0.50469000000000008, 1.1396E-05, 8775.008775008775, 0.00011396
+DataValue, 0.1, 0.50869000000000009, 1.1806E-05, 8470.2693545654747, 0.00011805999999999999
+DataValue, 0.1, 0.51363, 1.1808000000000001E-05, 8468.8346883468839, 0.00011808000000000001
+DataValue, 0.1, 0.52419, 1.1868E-05, 8426.0195483653515, 0.00011868
+DataValue, 0.1, 0.52871, 1.1786E-05, 8484.6427965382663, 0.00011786
+DataValue, 0.1, 0.53270000000000006, 1.1794000000000001E-05, 8478.8875699508226, 0.00011794
+DataValue, 0.1, 0.53671, 1.181E-05, 8467.4005080440311, 0.0001181
+DataValue, 0.1, 0.54070000000000007, 1.1818000000000001E-05, 8461.668641056016, 0.00011818000000000001
+DataValue, 0.1, 0.54471, 1.1806E-05, 8470.2693545654747, 0.00011805999999999999
+DataValue, 0.1, 0.54870000000000008, 1.1828000000000001E-05, 8454.5147108555975, 0.00011828
+DataValue, 0.1, 0.55271, 1.0826000000000001E-05, 9237.0219841123217, 0.00010826000000000001
+DataValue, 0.1, 0.55670000000000008, 1.1688E-05, 8555.7837097878164, 0.00011688
+DataValue, 0.1, 0.56071, 1.1952E-05, 8366.8005354752349, 0.00011952
+DataValue, 0.1, 0.56470000000000009, 1.1904E-05, 8400.5376344086035, 0.00011904
+DataValue, 0.1, 0.56869, 1.2122E-05, 8249.4637848539842, 0.00012122
+DataValue, 0.1, 0.57269, 1.283E-05, 7794.23226812159, 0.0001283
+DataValue, 0.1, 0.57671000000000006, 1.3096E-05, 7635.9193646915091, 0.00013095999999999998
+DataValue, 0.1, 0.58081, 1.2206E-05, 8192.6921186301824, 0.00012206
+DataValue, 0.1, 0.58471000000000006, 1.2472E-05, 8017.9602309172551, 0.00012471999999999999
+DataValue, 0.1, 0.5887, 1.348E-05, 7418.39762611276, 0.0001348
+DataValue, 0.1, 0.59269, 1.3498E-05, 7408.5049636983258, 0.00013497999999999999
+DataValue, 0.1, 0.5967, 1.3504E-05, 7405.2132701421806, 0.00013503999999999998
+DataValue, 0.1, 0.6007, 1.3538E-05, 7386.6154527995277, 0.00013538
+DataValue, 0.1, 0.60613000000000006, 1.354E-05, 7385.5243722304285, 0.0001354
+DataValue, 0.1, 0.60869000000000006, 1.3582E-05, 7362.6859078191728, 0.00013581999999999998
+DataValue, 0.1, 0.61269000000000007, 1.2430000000000001E-05, 8045.0522928399032, 0.0001243
+DataValue, 0.1, 0.61669000000000007, 1.2436000000000001E-05, 8041.1707944676746, 0.00012436
+DataValue, 0.1, 0.62196000000000007, 1.2586000000000001E-05, 7945.3360877165105, 0.00012586
+DataValue, 0.1, 0.6247, 1.257E-05, 7955.4494828957841, 0.0001257
+DataValue, 0.1, 0.62869000000000008, 1.2598E-05, 7937.7678996666136, 0.00012597999999999998
+DataValue, 0.1, 0.63269000000000009, 1.2564E-05, 7959.24864692773, 0.00012564
+DataValue, 0.1, 0.63775, 1.3184000000000001E-05, 7584.9514563106795, 0.00013184
+DataValue, 0.1, 0.6407, 1.3612000000000001E-05, 7346.4590067587424, 0.00013612
+DataValue, 0.1, 0.6446900000000001, 1.3668E-05, 7316.3593795727247, 0.00013668
+DataValue, 0.1, 0.6486900000000001, 1.3528E-05, 7392.0756948551161, 0.00013528
+DataValue, 0.1, 0.65338000000000007, 1.6878E-05, 5924.8726152387726, 0.00016878
+DataValue, 0.1, 0.65670000000000006, 1.6E-05, 6250.0000000000009, 0.00015999999999999999
+DataValue, 0.1, 0.66069, 1.5976E-05, 6259.3890836254386, 0.00015976
+DataValue, 0.1, 0.66469, 1.5244E-05, 6559.9580162686962, 0.00015244
+DataValue, 0.1, 0.66919000000000006, 1.5208E-05, 6575.4865860073642, 0.00015208
+DataValue, 0.1, 0.67270000000000008, 1.5224E-05, 6568.5759327377828, 0.00015224
+DataValue, 0.1, 0.67669, 1.5360000000000002E-05, 6510.4166666666661, 0.00015360000000000002
+DataValue, 0.1, 0.68069, 1.5312000000000002E-05, 6530.8254963427371, 0.00015312
+DataValue, 0.1, 0.68484, 1.5558E-05, 6427.56138321121, 0.00015557999999999997
+DataValue, 0.1, 0.68870000000000009, 1.5554E-05, 6429.2143500064294, 0.00015554
+DataValue, 0.1, 0.69269, 1.5574E-05, 6420.9580069346348, 0.00015574
+DataValue, 0.1, 0.69669, 1.5546E-05, 6432.5228354560659, 0.00015545999999999998
+DataValue, 0.1, 0.70071, 1.5624E-05, 6400.4096262160774, 0.00015624
+DataValue, 0.1, 0.7047000000000001, 1.5672000000000002E-05, 6380.8065339458908, 0.00015672
+DataValue, 0.1, 0.70869, 1.568E-05, 6377.5510204081638, 0.0001568
+DataValue, 0.1, 0.71281, 1.5662E-05, 6384.8806027327291, 0.00015662
+DataValue, 0.1, 0.7167, 1.5688E-05, 6374.298827129016, 0.00015687999999999998
+DataValue, 0.1, 0.7207, 1.5564000000000002E-05, 6425.0835260858385, 0.00015564000000000002
+DataValue, 0.1, 0.72469000000000006, 1.567E-05, 6381.6209317166558, 0.0001567
+DataValue, 0.1, 0.72898000000000007, 1.568E-05, 6377.5510204081638, 0.0001568
+DataValue, 0.1, 0.7327, 1.5646E-05, 6391.4099450338754, 0.00015645999999999998
+DataValue, 0.1, 0.73669000000000007, 1.5806E-05, 6326.7113754270531, 0.00015806
+DataValue, 0.1, 0.74069000000000007, 1.581E-05, 6325.110689437066, 0.0001581
+DataValue, 0.1, 0.7448800000000001, 1.5848E-05, 6309.9444724886416, 0.00015848000000000001
+DataValue, 0.1, 0.75621, 1.2630000000000001E-05, 7917.6563737133811, 0.0001263
+DataValue, 0.1, 0.76071000000000011, 1.2842E-05, 7786.9490733530611, 0.00012842
+DataValue, 0.1, 0.7647, 1.2808E-05, 7807.6202373516553, 0.00012807999999999998
+DataValue, 0.1, 0.76871000000000012, 1.2606000000000001E-05, 7932.7304458194512, 0.00012606
+DataValue, 0.1, 0.7727, 1.255E-05, 7968.1274900398412, 0.0001255
+DataValue, 0.1, 0.77671, 1.2188000000000001E-05, 8204.7915982934028, 0.00012188
+DataValue, 0.1, 0.78071, 1.2044E-05, 8302.8894055131186, 0.00012043999999999999
+DataValue, 0.1, 0.78471, 1.2028E-05, 8313.9341536415031, 0.00012028000000000001
+DataValue, 0.1, 0.78870000000000007, 1.2052E-05, 8297.37802854298, 0.00012052
+DataValue, 0.1, 0.7945000000000001, 1.2078E-05, 8279.5164762377881, 0.00012077999999999999
+DataValue, 0.1, 0.80071, 1.2056000000000001E-05, 8294.62508294625, 0.00012056000000000001
+DataValue, 0.1, 0.8049400000000001, 1.2072E-05, 8283.63154406892, 0.00012072
+DataValue, 0.1, 0.80870000000000009, 1.2100000000000001E-05, 8264.4628099173551, 0.000121
+DataValue, 0.1, 0.81271, 1.2066000000000001E-05, 8287.75070445881, 0.00012066
+DataValue, 0.1, 0.81671, 1.2088E-05, 8272.6671078755789, 0.00012088
+DataValue, 0.1, 0.82071, 1.2122E-05, 8249.4637848539842, 0.00012122
+DataValue, 0.1, 0.82471, 1.2366E-05, 8086.6893093967337, 0.00012366
+DataValue, 0.1, 0.82871000000000006, 1.2342E-05, 8102.4145195268193, 0.00012341999999999998
+DataValue, 0.1, 0.83270000000000011, 1.2304000000000001E-05, 8127.43823146944, 0.00012304000000000002
+DataValue, 0.1, 0.83671000000000006, 1.2312E-05, 8122.1572449642626, 0.00012312
+DataValue, 0.1, 0.84071000000000007, 1.234E-05, 8103.7277147487848, 0.0001234
+DataValue, 0.1, 0.84471000000000007, 1.2342E-05, 8102.4145195268193, 0.00012341999999999998
+DataValue, 0.1, 0.84870000000000012, 1.2168000000000001E-05, 8218.27744904668, 0.00012168
+DataValue, 0.1, 0.85537000000000007, 8.3741E-06, 11941.581781922834, 8.3741E-05
+DataValue, 0.1, 0.8607, 8.2938E-06, 12057.199353734115, 8.2938E-05
+DataValue, 0.1, 0.86471000000000009, 8.3358E-06, 11996.449051080879, 8.3358E-05
+DataValue, 0.1, 0.86896000000000007, 8.3517E-06, 11973.610163200307, 8.3517E-05
+DataValue, 0.1, 0.8727, 8.3498000000000009E-06, 11976.334762509281, 8.3498E-05
+DataValue, 0.1, 0.8767, 8.5331000000000014E-06, 11719.070443332434, 8.5331000000000014E-05
+DataValue, 0.1, 0.8807, 8.4651000000000013E-06, 11813.209530897448, 8.4651000000000013E-05
+DataValue, 0.1, 0.88469000000000009, 8.615600000000001E-06, 11606.85268582571, 8.6156E-05
+DataValue, 0.1, 0.88869000000000009, 8.4084E-06, 11892.869035726179, 8.4084E-05
+DataValue, 0.1, 0.89269000000000009, 8.5091000000000013E-06, 11752.124196448507, 8.5091E-05
+DataValue, 0.1, 0.8966900000000001, 8.3229000000000012E-06, 12015.0428336277, 8.3229000000000012E-05
+DataValue, 0.1, 0.9009100000000001, 8.2417000000000011E-06, 12133.41907616147, 8.2417000000000007E-05
+DataValue, 0.1, 0.90470000000000006, 8.2246E-06, 12158.646013179972, 8.2246E-05
+DataValue, 0.1, 0.90870000000000006, 8.2773000000000012E-06, 12081.234218887801, 8.2773E-05
+DataValue, 0.1, 0.91269000000000011, 8.2598E-06, 12106.830673866196, 8.2598E-05
+DataValue, 0.1, 0.91683, 8.1826E-06, 12221.054432576442, 8.1826E-05
+DataValue, 0.1, 0.92070000000000007, 8.2694E-06, 12092.775775751565, 8.2694E-05
+DataValue, 0.1, 0.92470000000000008, 8.2504000000000015E-06, 12120.624454571898, 8.2504000000000008E-05
+DataValue, 0.1, 0.92869000000000013, 8.2905000000000013E-06, 12061.998673180146, 8.2905E-05
+DataValue, 0.1, 0.9335500000000001, 7.6604E-06, 13054.148608427759, 7.6604E-05
+DataValue, 0.1, 0.93670000000000009, 7.550600000000001E-06, 13243.980610812385, 7.5506E-05
+DataValue, 0.1, 0.94070000000000009, 7.6188000000000006E-06, 13125.426576363732, 7.6188E-05
+DataValue, 0.1, 0.94469, 7.5544000000000009E-06, 13237.318648734512, 7.5544000000000007E-05
+DataValue, 0.1, 0.95029000000000008, 7.2846000000000005E-06, 13727.589709798753, 7.2846E-05
+DataValue, 0.1, 0.9527000000000001, 6.656E-06, 15024.038461538461, 6.656E-05
+DataValue, 0.1, 0.95670000000000011, 6.7555000000000008E-06, 14802.753312116052, 6.7555E-05
+DataValue, 0.1, 0.96069, 6.9545000000000009E-06, 14379.178948882018, 6.9545E-05
+DataValue, 0.1, 0.96589, 6.8084000000000007E-06, 14687.738675753481, 6.8084000000000007E-05
+DataValue, 0.1, 0.96870000000000012, 6.8217000000000011E-06, 14659.102569740679, 6.8217E-05
+DataValue, 0.1, 0.97270000000000012, 6.8777000000000011E-06, 14539.7443912936, 6.8777000000000009E-05
+DataValue, 0.1, 0.97669000000000006, 6.7862E-06, 14735.787333117209, 6.7862E-05
+DataValue, 0.1, 0.9815600000000001, 6.7937000000000007E-06, 14719.519554881728, 6.7937E-05
+DataValue, 0.1, 0.98470000000000013, 6.935200000000001E-06, 14419.194832160571, 6.935200000000001E-05
+DataValue, 0.1, 0.98870000000000013, 6.5593000000000009E-06, 15245.529248547862, 6.5593000000000007E-05
+DataValue, 0.1, 0.99269000000000007, 6.3967000000000009E-06, 15633.060796973437, 6.3967E-05
+DataValue, 0.1, 0.99728, 6.4044000000000009E-06, 15614.265192680032, 6.4044E-05
+DataValue, 0.1, 1.0007000000000001, 6.3668000000000006E-06, 15706.477351259659, 6.3668E-05
+DataValue, 0.1, 1.0047000000000002, 6.3843000000000009E-06, 15663.424337828736, 6.3843E-05
+DataValue, 0.1, 1.00869, 6.3794E-06, 15675.455371978556, 6.3793999999999993E-05
+DataValue, 0.1, 1.01302, 6.3642000000000008E-06, 15712.894000817068, 6.3642E-05
+DataValue, 0.1, 1.0167000000000002, 6.3702000000000004E-06, 15698.094251357885, 6.3702E-05
+DataValue, 0.1, 1.0207000000000002, 6.3605E-06, 15722.034431255404, 6.3605E-05
+DataValue, 0.1, 1.0247000000000002, 6.3838000000000006E-06, 15664.651148218929, 6.3838000000000008E-05
+DataValue, 0.1, 1.0287000000000002, 6.2130000000000005E-06, 16095.284081764043, 6.213E-05
+DataValue, 0.1, 1.0327000000000002, 6.1381000000000006E-06, 16291.686352454342, 6.1381E-05
+DataValue, 0.1, 1.0367000000000002, 6.1486000000000007E-06, 16263.864944865496, 6.1486E-05
+DataValue, 0.1, 1.0407000000000002, 6.1578000000000006E-06, 16239.566078794374, 6.1578E-05
+DataValue, 0.1, 1.0447000000000002, 6.1478000000000007E-06, 16265.981326653437, 6.1478E-05
+DataValue, 0.1, 1.0487000000000002, 6.148E-06, 16265.452179570591, 6.148E-05
+DataValue, 0.1, 1.0527000000000002, 6.7948000000000006E-06, 14717.136633896509, 6.7948000000000007E-05
+DataValue, 0.1, 1.05694, 6.5281000000000011E-06, 15318.392794228028, 6.5281E-05
+DataValue, 0.1, 1.0607, 6.5782000000000008E-06, 15201.726916177677, 6.5782E-05
+DataValue, 0.1, 1.0647, 7.0907000000000006E-06, 14102.979959665478, 7.0907E-05
+DataValue, 0.1, 1.0687, 8.291E-06, 12061.271257990591, 8.291E-05
+DataValue, 0.1, 1.07285, 5.7378E-06, 17428.282617030916, 5.7378E-05
+DataValue, 0.1, 1.0767, 5.7449000000000007E-06, 17406.743372382462, 5.7449000000000005E-05
+DataValue, 0.1, 1.0807, 5.7328E-06, 17443.483114708346, 5.7328000000000004E-05
+DataValue, 0.1, 1.0847, 5.7364000000000007E-06, 17432.536085349697, 5.7364E-05
+DataValue, 0.1, 1.08884, 5.5594000000000005E-06, 17987.552613591393, 5.5594E-05
+DataValue, 0.1, 1.0927, 7.1264000000000009E-06, 14032.330489447686, 7.1264E-05
+DataValue, 0.1, 1.0967, 7.1196E-06, 14045.732906343053, 7.1196E-05
+DataValue, 0.1, 1.1007, 7.0999E-06, 14084.705418386175, 7.0999E-05
+DataValue, 0.1, 1.1061400000000001, 7.1125000000000009E-06, 14059.7539543058, 7.1125000000000008E-05
+DataValue, 0.1, 1.1087, 7.1081000000000006E-06, 14068.457112308493, 7.1081E-05
+DataValue, 0.1, 1.1127, 7.1200000000000004E-06, 14044.943820224718, 7.12E-05
+DataValue, 0.1, 1.1166900000000002, 7.082400000000001E-06, 14119.507511577995, 7.0824000000000012E-05
+DataValue, 0.1, 1.12199, 7.099400000000001E-06, 14085.697382877424, 7.0994E-05
+DataValue, 0.1, 1.1247, 7.0481E-06, 14188.220938976461, 7.0481E-05
+DataValue, 0.1, 1.1287, 7.0860000000000004E-06, 14112.334180073383, 7.086E-05
+DataValue, 0.1, 1.1326900000000002, 7.105200000000001E-06, 14074.199178066767, 7.105200000000001E-05
+DataValue, 0.1, 1.13781, 7.0944000000000011E-06, 14095.624718087503, 7.0944E-05
+DataValue, 0.1, 1.1407, 7.0888000000000006E-06, 14106.759959372532, 7.0888E-05
+DataValue, 0.1, 1.1447, 7.0798E-06, 14124.692787931863, 7.0798E-05
+DataValue, 0.1, 1.1487, 7.0879E-06, 14108.551192878003, 7.0879E-05
+DataValue, 0.1, 1.15348, 7.3844000000000008E-06, 13542.0616434646, 7.3844E-05
+DataValue, 0.1, 1.1567, 6.9761000000000009E-06, 14334.656899987098, 6.9761E-05
+DataValue, 0.1, 1.1607, 6.3487000000000007E-06, 15751.256162678972, 6.3487E-05
+DataValue, 0.1, 1.1647, 6.5109000000000006E-06, 15358.859758251547, 6.5109E-05
+DataValue, 0.1, 1.1693, 6.3598000000000005E-06, 15723.76489826724, 6.3598E-05
+DataValue, 0.1, 1.1727, 6.3471000000000006E-06, 15755.226796489735, 6.3471E-05
+DataValue, 0.1, 1.1767, 6.3776000000000006E-06, 15679.879578524837, 6.3776000000000007E-05
+DataValue, 0.1, 1.18069, 6.372400000000001E-06, 15692.674659468958, 6.3724E-05
+DataValue, 0.1, 1.18534, 6.292800000000001E-06, 15891.177218408338, 6.2928E-05
+DataValue, 0.1, 1.2047100000000002, 6.298600000000001E-06, 15876.543993903406, 6.298600000000001E-05
+DataValue, 0.1, 1.2087100000000002, 6.4711000000000006E-06, 15453.323237162151, 6.4711E-05
+DataValue, 0.1, 1.2127000000000001, 6.4649000000000006E-06, 15468.143358752648, 6.4649E-05
+DataValue, 0.1, 1.2167100000000002, 6.3195E-06, 15824.036711765171, 6.3195E-05
+DataValue, 0.1, 1.2207100000000002, 6.3602000000000005E-06, 15722.776013332914, 6.3602E-05
+DataValue, 0.1, 1.2247100000000002, 6.3358E-06, 15783.326493891853, 6.3358E-05
+DataValue, 0.1, 1.2287100000000002, 6.338400000000001E-06, 15776.852202448567, 6.3384E-05
+DataValue, 0.1, 1.2327100000000002, 6.3022E-06, 15867.474850052362, 6.3022E-05
+DataValue, 0.1, 1.2367000000000001, 6.313E-06, 15840.32947885316, 6.313E-05
+DataValue, 0.1, 1.2407000000000001, 6.4766000000000008E-06, 15440.200104993359, 6.476600000000001E-05
+DataValue, 0.1, 1.24483, 6.4650000000000008E-06, 15467.904098994586, 6.465E-05
+DataValue, 0.1, 1.2488000000000001, 6.3120000000000007E-06, 15842.839036755386, 6.312E-05
+DataValue, 0.1, 1.25279, 7.6042000000000008E-06, 13150.627284921489, 7.6042E-05
+DataValue, 0.1, 1.25671, 7.4796E-06, 13369.698914380448, 7.4796E-05
+DataValue, 0.1, 1.2607000000000002, 8.0103E-06, 12483.926944059524, 8.0103E-05
+DataValue, 0.1, 1.26475, 7.9904E-06, 12515.018021625951, 7.9904E-05
+DataValue, 0.1, 1.2688000000000002, 7.7259E-06, 12943.475841002344, 7.7259E-05
+DataValue, 0.1, 1.2727000000000002, 7.7045E-06, 12979.42760724252, 7.7045E-05
+DataValue, 0.1, 1.2767600000000001, 7.7242000000000014E-06, 12946.324538463528, 7.7242E-05
+DataValue, 0.1, 1.2807000000000002, 7.7183E-06, 12956.22092947929, 7.7183E-05
+DataValue, 0.1, 1.2847000000000002, 7.7529000000000016E-06, 12898.399308645796, 7.7529000000000009E-05
+DataValue, 0.1, 1.2886900000000001, 7.7477E-06, 12907.056287672471, 7.7477E-05
+DataValue, 0.1, 1.2945000000000002, 7.7612000000000012E-06, 12884.605473380403, 7.7612E-05
+DataValue, 0.1, 1.3007000000000002, 7.7501E-06, 12903.059315363673, 7.7501E-05
+DataValue, 0.1, 1.3047000000000002, 7.7568E-06, 12891.914191419142, 7.7568E-05
+DataValue, 0.1, 1.3087000000000002, 7.765000000000001E-06, 12878.3000643915, 7.765E-05
+DataValue, 0.1, 1.3127000000000002, 7.7391E-06, 12921.3991290977, 7.7390999999999991E-05
+DataValue, 0.1, 1.3167000000000002, 7.7520000000000013E-06, 12899.896800825592, 7.752E-05
+DataValue, 0.1, 1.3207000000000002, 7.7641E-06, 12879.792892930282, 7.7641E-05
+DataValue, 0.1, 1.3247000000000002, 7.7433000000000009E-06, 12914.3905053401, 7.7433E-05
+DataValue, 0.1, 1.3287000000000002, 7.7477E-06, 12907.056287672471, 7.7477E-05
+DataValue, 0.1, 1.3327000000000002, 8.1063E-06, 12336.084280127801, 8.1063E-05
+DataValue, 0.1, 1.3366900000000002, 8.1212000000000011E-06, 12313.451214106288, 8.1212000000000008E-05
+DataValue, 0.1, 1.3407, 8.1252000000000014E-06, 12307.389356569684, 8.1252000000000014E-05
+DataValue, 0.1, 1.34559, 8.103E-06, 12341.108231519191, 8.103E-05
+DataValue, 0.1, 1.35271, 5.8072000000000009E-06, 17220.002755200439, 5.8072000000000009E-05
+DataValue, 0.1, 1.3567, 5.6891E-06, 17577.472710973616, 5.6891E-05
+DataValue, 0.1, 1.3607, 5.6521000000000005E-06, 17692.539056279966, 5.6521E-05
+DataValue, 0.1, 1.3647500000000001, 5.6508E-06, 17696.609329652438, 5.6508E-05
+DataValue, 0.1, 1.3687, 5.6510000000000006E-06, 17695.983011856308, 5.6510000000000006E-05
+DataValue, 0.1, 1.3727, 5.6346E-06, 17747.488730344656, 5.6346E-05
+DataValue, 0.1, 1.3767, 5.7143000000000005E-06, 17499.956250109375, 5.7143000000000005E-05
+DataValue, 0.1, 1.38071, 5.7328E-06, 17443.483114708346, 5.7328000000000004E-05
+DataValue, 0.1, 1.3847, 5.6847000000000008E-06, 17591.077805337132, 5.6847000000000006E-05
+DataValue, 0.1, 1.3889, 5.6865000000000005E-06, 17585.509540138926, 5.6865000000000005E-05
+DataValue, 0.1, 1.3927100000000001, 5.7060000000000009E-06, 17525.411847178406, 5.7060000000000006E-05
+DataValue, 0.1, 1.3967100000000001, 5.7722E-06, 17324.417033366826, 5.7722E-05
+DataValue, 0.1, 1.4007100000000001, 5.7131E-06, 17503.632003640756, 5.7131E-05
+DataValue, 0.1, 1.4047, 5.7365000000000009E-06, 17432.232197332865, 5.7365000000000004E-05
+DataValue, 0.1, 1.4087100000000001, 5.7820000000000007E-06, 17295.053614666205, 5.7820000000000005E-05
+DataValue, 0.1, 1.4127, 5.7116000000000005E-06, 17508.228867567756, 5.7116E-05
+DataValue, 0.1, 1.4167, 5.723800000000001E-06, 17470.910933296062, 5.723800000000001E-05
+DataValue, 0.1, 1.42069, 5.7139000000000005E-06, 17501.181329739757, 5.7139E-05
+DataValue, 0.1, 1.4247, 5.7021000000000009E-06, 17537.398502306165, 5.7021000000000009E-05
+DataValue, 0.1, 1.42869, 5.7108000000000004E-06, 17510.681515724591, 5.7108E-05
+DataValue, 0.1, 1.43358, 5.7469000000000008E-06, 17400.685587012125, 5.7469000000000008E-05
+DataValue, 0.1, 1.4367, 5.698300000000001E-06, 17549.093589316111, 5.6983000000000007E-05
+DataValue, 0.1, 1.4407, 5.7487000000000005E-06, 17395.237184059002, 5.7487E-05
+DataValue, 0.1, 1.44469, 5.633000000000001E-06, 17752.529735487304, 5.6330000000000004E-05
+DataValue, 0.1, 1.4500700000000002, 7.76E-06, 12886.59793814433, 7.76E-05
+DataValue, 0.1, 1.4527, 7.7499E-06, 12903.392301836153, 7.7499E-05
+DataValue, 0.1, 1.4567, 7.6472E-06, 13076.681661261639, 7.6472E-05
+DataValue, 0.1, 1.4607, 7.6743E-06, 13030.504410825743, 7.6743E-05
+DataValue, 0.1, 1.4659300000000002, 7.7318000000000011E-06, 12933.598903230812, 7.7318000000000007E-05
+DataValue, 0.1, 1.4687000000000001, 7.5982E-06, 13161.011818588613, 7.5982E-05
+DataValue, 0.1, 1.4727000000000001, 7.7363E-06, 12926.075772656179, 7.7363E-05
+DataValue, 0.1, 1.47669, 7.6431000000000014E-06, 13083.696405908595, 7.6431000000000014E-05
+DataValue, 0.1, 1.4816, 7.6161000000000007E-06, 13130.079699583775, 7.6161E-05
+DataValue, 0.1, 1.4847000000000001, 7.6074000000000011E-06, 13145.095564844756, 7.6074E-05
+DataValue, 0.1, 1.4887000000000001, 7.6397E-06, 13089.519221958977, 7.6397000000000007E-05
+DataValue, 0.1, 1.49269, 7.6464E-06, 13078.049801213643, 7.6463999999999992E-05
+DataValue, 0.1, 1.49733, 7.6509000000000016E-06, 13070.357735691225, 7.6509000000000009E-05
+DataValue, 0.1, 1.5007000000000001, 7.7537E-06, 12897.068496330785, 7.7537E-05
+DataValue, 0.1, 1.5047000000000002, 7.7586E-06, 12888.923259350913, 7.7586E-05
+DataValue, 0.1, 1.5087000000000002, 7.7513000000000015E-06, 12901.061757382631, 7.7513000000000015E-05
+DataValue, 0.1, 1.5131100000000002, 7.7549000000000009E-06, 12895.072792685915, 7.7549E-05
+DataValue, 0.1, 1.5167000000000002, 7.7748E-06, 12862.067191439008, 7.7748E-05
+DataValue, 0.1, 1.5207000000000002, 7.7971E-06, 12825.281194290184, 7.7971E-05
+DataValue, 0.1, 1.52469, 7.8061000000000014E-06, 12810.494356977235, 7.806100000000001E-05
+DataValue, 0.1, 1.5287000000000002, 7.8091000000000012E-06, 12805.572985363229, 7.8091000000000008E-05
+DataValue, 0.1, 1.5327000000000002, 7.6919E-06, 13000.689036518936, 7.6919E-05
+DataValue, 0.1, 1.5366900000000001, 7.6819E-06, 13017.612830159205, 7.6819E-05
+DataValue, 0.1, 1.5407000000000002, 7.6964000000000014E-06, 12993.087677355645, 7.6964E-05
+DataValue, 0.1, 1.5447000000000002, 7.7065000000000015E-06, 12976.059170829818, 7.7065000000000008E-05
+DataValue, 0.1, 1.5487000000000002, 7.7092E-06, 12971.51455403933, 7.7092E-05
+DataValue, 0.1, 1.5527000000000002, 7.0473000000000011E-06, 14189.831566699302, 7.0473E-05
+DataValue, 0.1, 1.55695, 7.0757000000000007E-06, 14132.87731249205, 7.0757E-05
+DataValue, 0.1, 1.5607000000000002, 7.0501000000000005E-06, 14184.195968851505, 7.0501E-05
+DataValue, 0.1, 1.5647000000000002, 8.5087E-06, 11752.676672112073, 8.5087E-05
+DataValue, 0.1, 1.5686900000000001, 8.5858E-06, 11647.138298120153, 8.585799999999999E-05
+DataValue, 0.1, 1.5729000000000002, 8.6565000000000009E-06, 11552.012938254491, 8.6565000000000009E-05
+DataValue, 0.1, 1.5767000000000002, 8.6739E-06, 11528.839391738435, 8.6739E-05
+DataValue, 0.1, 1.5806900000000002, 8.6708E-06, 11532.961203118513, 8.6708E-05
+DataValue, 0.1, 1.5847000000000002, 8.6505000000000013E-06, 11560.025432055949, 8.6505000000000013E-05
+DataValue, 0.1, 1.58885, 8.6202000000000009E-06, 11600.65891742651, 8.6202E-05
+DataValue, 0.1, 1.5927000000000002, 8.6590000000000013E-06, 11548.677676406051, 8.659000000000001E-05
+DataValue, 0.1, 1.5967000000000002, 8.6557E-06, 11553.080628949709, 8.6557E-05
+DataValue, 0.1, 1.6006900000000002, 8.6679E-06, 11536.819760264885, 8.6679E-05
+DataValue, 0.1, 1.6061800000000002, 8.6518E-06, 11558.288448646525, 8.6518E-05
+DataValue, 0.1, 1.6087000000000002, 8.6744000000000012E-06, 11528.174859356266, 8.6744000000000008E-05
+DataValue, 0.1, 1.6127, 8.6578E-06, 11550.278361708517, 8.6578E-05
+DataValue, 0.1, 1.6166900000000002, 8.6575000000000014E-06, 11550.678602367889, 8.6575E-05
+DataValue, 0.1, 1.6220100000000002, 8.6534000000000009E-06, 11556.151339357939, 8.6534000000000009E-05
+DataValue, 0.1, 1.6247, 8.6593E-06, 11548.277574399779, 8.6593E-05
+DataValue, 0.1, 1.6287, 8.66E-06, 11547.344110854505, 8.6599999999999991E-05
+DataValue, 0.1, 1.6326900000000002, 8.6630000000000016E-06, 11543.345261456769, 8.6630000000000016E-05
+DataValue, 0.1, 1.6379100000000002, 8.6491000000000016E-06, 11561.896613520481, 8.6491000000000009E-05
+DataValue, 0.1, 1.6407, 8.6505000000000013E-06, 11560.025432055949, 8.6505000000000013E-05
+DataValue, 0.1, 1.6446900000000002, 8.6393E-06, 11575.011864387161, 8.6393E-05
+DataValue, 0.1, 1.6487, 8.6638000000000017E-06, 11542.279369329854, 8.6638E-05
+DataValue, 0.1, 1.65361, 6.0083000000000006E-06, 16643.642960571211, 6.0083E-05
+DataValue, 0.1, 1.6567, 5.9455000000000009E-06, 16819.443276427548, 5.9455000000000006E-05
+DataValue, 0.1, 1.6607, 5.9339000000000009E-06, 16852.323092738334, 5.9339000000000009E-05
+DataValue, 0.1, 1.6646900000000002, 5.9725000000000008E-06, 16743.407283382166, 5.9725000000000008E-05
+DataValue, 0.1, 1.66897, 5.960600000000001E-06, 16776.834546857695, 5.9606000000000005E-05
+DataValue, 0.1, 1.6727, 5.9748000000000008E-06, 16736.9619066747, 5.9748000000000005E-05
+DataValue, 0.1, 1.6766900000000002, 5.963E-06, 16770.08217340265, 5.963E-05
+DataValue, 0.1, 1.6806900000000002, 6.0828000000000004E-06, 16439.797461695271, 6.0828E-05
+DataValue, 0.1, 1.68487, 6.0853000000000008E-06, 16433.043563998486, 6.0853000000000008E-05
+DataValue, 0.1, 1.6887, 6.0936E-06, 16410.660364973086, 6.0936E-05
+DataValue, 0.1, 1.69269, 6.076100000000001E-06, 16457.925313934924, 6.076100000000001E-05
+DataValue, 0.1, 1.69669, 6.5934E-06, 15166.6818333485, 6.5934E-05
+DataValue, 0.1, 1.7015700000000003, 6.7797000000000005E-06, 14749.915187987668, 6.7797E-05
+DataValue, 0.1, 1.7047, 6.8207000000000006E-06, 14661.251777676778, 6.8207E-05
+DataValue, 0.1, 1.70869, 6.8281000000000007E-06, 14645.362545949824, 6.8281E-05
+DataValue, 0.1, 1.71269, 6.8063E-06, 14692.270396544378, 6.8063E-05
+DataValue, 0.1, 1.7180700000000002, 6.6417E-06, 15056.386166192391, 6.6417E-05
+DataValue, 0.1, 1.7207000000000001, 6.8135000000000009E-06, 14676.744698025977, 6.8135000000000011E-05
+DataValue, 0.1, 1.7247000000000001, 6.7674000000000006E-06, 14776.723704820166, 6.7674E-05
+DataValue, 0.1, 1.72869, 6.620400000000001E-06, 15104.827502869915, 6.6204E-05
+DataValue, 0.1, 1.7339300000000002, 6.584100000000001E-06, 15188.104676417428, 6.5841000000000009E-05
+DataValue, 0.1, 1.7367000000000001, 6.7395000000000004E-06, 14837.895986349136, 6.7395E-05
+DataValue, 0.1, 1.74069, 6.7924E-06, 14722.336729285673, 6.7924E-05
+DataValue, 0.1, 1.74469, 6.7827E-06, 14743.391274861044, 6.7827E-05
+DataValue, 0.1, 1.74961, 6.065300000000001E-06, 16487.23063986942, 6.065300000000001E-05
+DataValue, 0.1, 1.7527000000000002, 5.5668000000000006E-06, 17963.641589423009, 5.5668E-05
+DataValue, 0.1, 1.75669, 5.5807000000000006E-06, 17918.899062841578, 5.5807E-05
+DataValue, 0.1, 1.76069, 5.537200000000001E-06, 18059.669146861226, 5.5372000000000004E-05
+DataValue, 0.1, 1.7653200000000002, 5.5702000000000005E-06, 17952.676744102544, 5.5702E-05
+DataValue, 0.1, 1.7687000000000002, 5.5727000000000009E-06, 17944.622893749885, 5.5727000000000004E-05
+DataValue, 0.1, 1.7727000000000002, 5.4178000000000009E-06, 18457.676547676176, 5.4178000000000009E-05
+DataValue, 0.1, 1.77669, 5.4263000000000009E-06, 18428.763614249117, 5.4263000000000005E-05
+DataValue, 0.1, 1.7810000000000001, 5.4385000000000005E-06, 18387.423002666175, 5.4385E-05
+DataValue, 0.1, 1.7847000000000002, 5.4635E-06, 18303.285439736432, 5.4635E-05
+DataValue, 0.1, 1.7886900000000001, 5.4577E-06, 18322.736683951116, 5.4577E-05
+DataValue, 0.1, 1.7926900000000001, 5.4510000000000008E-06, 18345.2577508714, 5.4510000000000005E-05
+DataValue, 0.1, 1.7967000000000002, 5.4727E-06, 18272.516308220806, 5.4727E-05
+DataValue, 0.1, 1.8007000000000002, 5.4476E-06, 18356.707540935458, 5.4476E-05
+DataValue, 0.1, 1.8047000000000002, 5.6869000000000006E-06, 17584.2726265628, 5.6869E-05
+DataValue, 0.1, 1.8086900000000001, 5.8070000000000005E-06, 17220.595832615807, 5.8070000000000005E-05
+DataValue, 0.1, 1.8127000000000002, 5.717600000000001E-06, 17489.855883587516, 5.717600000000001E-05
+DataValue, 0.1, 1.8167000000000002, 5.8703E-06, 17034.904519360171, 5.8703000000000004E-05
+DataValue, 0.1, 1.8206900000000001, 5.932000000000001E-06, 16857.720836142951, 5.9320000000000008E-05
+DataValue, 0.1, 1.8249600000000001, 5.8753E-06, 17020.407468554797, 5.8753E-05
+DataValue, 0.1, 1.8287000000000002, 5.9164000000000006E-06, 16902.170238658644, 5.9164000000000005E-05
+DataValue, 0.1, 1.8326900000000002, 6.1131000000000008E-06, 16358.312476484925, 6.1131000000000008E-05
+DataValue, 0.1, 1.8367000000000002, 6.1241E-06, 16328.929965219379, 6.1241E-05
+DataValue, 0.1, 1.8408400000000003, 6.1122000000000005E-06, 16360.72118058964, 6.1122E-05
+DataValue, 0.1, 1.8447000000000002, 6.1490000000000008E-06, 16262.806960481377, 6.1490000000000009E-05
+DataValue, 0.1, 1.8486900000000002, 6.1170000000000009E-06, 16347.882949158082, 6.117E-05
+DataValue, 0.1, 1.8526900000000002, 4.0952E-06, 24418.831803086541, 4.0952E-05
+DataValue, 0.1, 1.85684, 4.0694E-06, 24573.647220720497, 4.0694E-05
+DataValue, 0.1, 1.8607000000000002, 4.0702000000000004E-06, 24568.817257137242, 4.0702000000000004E-05
+DataValue, 0.1, 1.8646900000000002, 4.0509000000000005E-06, 24685.872275296846, 4.0509E-05
+DataValue, 0.1, 1.8687000000000003, 4.0623E-06, 24616.596509366616, 4.0623E-05
+DataValue, 0.1, 1.8735800000000003, 4.0573E-06, 24646.932689226825, 4.0573E-05
+DataValue, 0.1, 1.8767000000000003, 4.0460000000000007E-06, 24715.768660405334, 4.046E-05
+DataValue, 0.1, 1.8807000000000003, 4.0374000000000005E-06, 24768.415316788029, 4.0374000000000003E-05
+DataValue, 0.1, 1.8846900000000002, 4.0245E-06, 24847.807181016276, 4.0245E-05
+DataValue, 0.1, 1.8901000000000001, 4.0577E-06, 24644.503043596127, 4.0577E-05
+DataValue, 0.1, 1.8927, 4.0688000000000008E-06, 24577.270939834838, 4.0688000000000008E-05
+DataValue, 0.1, 1.8966900000000002, 4.0403E-06, 24750.63732891122, 4.0403E-05
+DataValue, 0.1, 1.9007, 4.0460000000000007E-06, 24715.768660405334, 4.046E-05
+DataValue, 0.1, 1.9059800000000002, 4.0589E-06, 24637.216979969944, 4.0589E-05
+DataValue, 0.1, 1.9087, 4.0667E-06, 24589.962377357562, 4.0667E-05
+DataValue, 0.1, 1.9126900000000002, 4.0798E-06, 24511.005441443209, 4.0798E-05
+DataValue, 0.1, 1.9167, 4.0771E-06, 24527.237497240687, 4.0771E-05
+DataValue, 0.1, 1.9216600000000002, 4.0630000000000007E-06, 24612.355402412009, 4.063E-05
+DataValue, 0.1, 1.9247, 4.0725E-06, 24554.941682013505, 4.0725E-05
+DataValue, 0.1, 1.9287, 4.0692000000000008E-06, 24574.855008355447, 4.0692E-05
+DataValue, 0.1, 1.9326900000000002, 4.0615E-06, 24621.445278837869, 4.0614999999999997E-05
+DataValue, 0.1, 1.9373300000000002, 4.0674E-06, 24585.730442051434, 4.0674E-05
+DataValue, 0.1, 1.9407, 4.0806E-06, 24506.20006861736, 4.0806E-05
+DataValue, 0.1, 1.9446900000000003, 4.0805E-06, 24506.800637176817, 4.0805E-05
+DataValue, 0.1, 1.9486900000000003, 4.0632E-06, 24611.143925969678, 4.0632E-05
+DataValue, 0.1, 1.95307, 4.2399000000000007E-06, 23585.461921271726, 4.2399000000000005E-05
+DataValue, 0.1, 1.9567, 4.3418000000000005E-06, 23031.922244230504, 4.3418000000000003E-05
+DataValue, 0.1, 1.9606900000000003, 4.4009000000000005E-06, 22722.624917630485, 4.4009000000000005E-05
+DataValue, 0.1, 1.9647000000000001, 4.2341000000000007E-06, 23617.77001015564, 4.2341000000000007E-05
+DataValue, 0.1, 1.9687000000000001, 4.2472000000000006E-06, 23544.923714447163, 4.2472E-05
+DataValue, 0.1, 1.9953100000000001, 3.4213E-06, 29228.655774120947, 3.4213E-05
+DataValue, 0.1, 2.0007, 3.4856000000000006E-06, 28689.465228368139, 3.4856000000000006E-05
+DataValue, 0.1, 2.00471, 3.4767000000000005E-06, 28762.907354675408, 3.4767E-05
+DataValue, 0.1, 2.00891, 3.4885E-06, 28665.615594094885, 3.4885E-05
+DataValue, 0.1, 2.01271, 3.4759000000000005E-06, 28769.527316666186, 3.4759000000000004E-05
+DataValue, 0.1, 2.0167, 3.4711000000000005E-06, 28809.311169369939, 3.4711E-05
+DataValue, 0.1, 2.0207100000000002, 3.4869000000000004E-06, 28678.769107229917, 3.4869E-05
+DataValue, 0.1, 2.0247, 3.4852000000000005E-06, 28692.757947893948, 3.4852000000000004E-05
+DataValue, 0.1, 2.0287100000000002, 3.4832000000000004E-06, 28709.232889297196, 3.4832E-05
+DataValue, 0.1, 2.0327, 3.4755000000000004E-06, 28772.838440512154, 3.4755E-05
+DataValue, 0.1, 2.0367100000000002, 3.4807000000000004E-06, 28729.853190450194, 3.4807E-05
+DataValue, 0.1, 2.0407, 3.464E-06, 28868.36027713626, 3.464E-05
+DataValue, 0.1, 2.0461, 3.4862E-06, 28684.527565830991, 3.4862E-05
+DataValue, 0.1, 2.0487900000000003, 3.4830000000000004E-06, 28710.881424059717, 3.4830000000000004E-05
+DataValue, 0.1, 2.0527, 3.4904000000000005E-06, 28650.011460004582, 3.4904E-05
+DataValue, 0.1, 2.0567100000000003, 3.5100000000000003E-06, 28490.02849002849, 3.51E-05
+DataValue, 0.1, 2.0607, 3.5074000000000005E-06, 28511.147858812794, 3.5074E-05
+DataValue, 0.1, 2.0647100000000003, 3.503E-06, 28546.959748786754, 3.503E-05
+DataValue, 0.1, 2.0687, 3.5154000000000003E-06, 28446.265005404788, 3.5154E-05
+DataValue, 0.1, 2.0727100000000003, 3.4927000000000005E-06, 28631.144959486926, 3.4927E-05
+DataValue, 0.1, 2.0767, 3.5081000000000003E-06, 28505.458795359311, 3.5081E-05
+DataValue, 0.1, 2.0807100000000003, 3.5123000000000002E-06, 28471.372035418386, 3.5123E-05
+DataValue, 0.1, 2.0847, 3.4981000000000004E-06, 28586.947199908518, 3.4981E-05
+DataValue, 0.1, 2.08869, 3.4986000000000003E-06, 28582.861716115018, 3.4986E-05

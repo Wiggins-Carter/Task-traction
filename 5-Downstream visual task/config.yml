@@ -1,0 +1,104 @@
+project:
+  image_dir: ./img
+  image_ext: jpg
+  start_id: 1
+  end_id: 40
+  roi_dir: ./box_outputs
+  track_label_dir: ./track_label
+  seg_label_dir: ./seg_label
+  output_root: ./results
+
+flow:
+  pyr_scale: 0.5
+  levels: 3
+  winsize: 15
+  iterations: 3
+  poly_n: 5
+  poly_sigma: 1.2
+  flags: 0
+  gaussian_blur: true
+  blur_ksize: 21
+  remove_global_flow: false
+  global_flow_method: median
+  global_flow_sample_stride: 4
+
+roi:
+  enabled: true
+  id_mode: prev
+  fallback: full
+  min_size: 16
+  pad_tracking: 10
+  pad_segmentation: 50
+  pad_prediction: 30
+
+tracking:
+  output_dir: ./results/tracking
+  bin_thresh: 1.0
+  morph_kernel_size: 3
+  min_contour_area: 200
+  nms_iou_thresh: 0.9
+  output_mode: largest
+  keep_boxes_area_ratio: 0.0
+  enable_warp: false
+  warp_method: ecc
+  ecc_motion: affine
+  ecc_iters: 80
+  ecc_eps: 1.0e-5
+  ecc_downscale: 0.5
+  ecc_gauss: 5
+  enable_kf: true
+  meas_select: largest
+  assoc_iou_thresh: 0.05
+  max_missed: 30
+  kf_q_pos: 3.0
+  kf_q_size: 3.0
+  kf_r_pos: 30.0
+  kf_r_size: 50.0
+  success_iou_thresh: 0.0
+  save_flow_vis: true
+  save_pred_only: true
+  draw_gt_on_vis: true
+  draw_gt_on_pred_only: false
+  verbose: true
+
+segmentation:
+  output_dir: ./results/segmentation
+  bin_thresh: 0.1
+  morph_kernel_size: 30
+  morph_iterations: 5
+  mem_pick: largest
+  empty_gt_policy: skip
+  save_flow_vis: true
+  save_eval_overlay: false
+  overlay_alpha: 0.35
+  label_class_filter: null
+  verbose: true
+
+prediction:
+  output_dir: ./results/prediction
+  horizon: 10
+  bin_thresh: 0.1
+  morph_kernel_size: 3
+  min_contour_area: 500
+  nms_iou_thresh: 0.9
+  meas_select: assoc
+  assoc_iou_thresh: 0.05
+  flow_stat: median
+  flow_min_motion_pixels: 80
+  flow_gain: 1.0
+  dt: 1.0
+  q_pos: 10.0
+  q_vel: 80.0
+  r_meas: 35.0
+  p0_pos: 200.0
+  p0_vel: 400.0
+  fallback_full_flow: true
+  draw_roi: true
+  draw_mask_boxes: false
+  draw_gt_future: true
+  draw_meas_center: false
+  draw_pred_traj: true
+  pred_point_radius: 4
+  meas_point_radius: 4
+  gt_point_radius: 4
+  verbose: true
